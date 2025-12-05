@@ -1,0 +1,618 @@
+2025/10/19-02:31:32.009 cfc Reusing MANIFEST /home/phoenixar/.config/google-chrome/Default/Local Extension Settings/nkbihfbeogaeaoehlefnkodbefgpgknn/MANIFEST-000001
+2025/10/19-02:31:32.009 cfc Recovering log #188
+2025/10/19-02:31:32.040 cfc Reusing old log /home/phoenixar/.config/google-chrome/Default/Local Extension Settings/nkbihfbeogaeaoehlefnkodbefgpgknn/000188.log 
+2025/10/19-02:31:35.007 cf2 Level-0 table #193: started
+2025/10/19-02:31:35.033 cf2 Level-0 table #193: 2209744 bytes OK
+2025/10/19-02:31:35.036 cf2 Delete type=0 #188
+2025/10/19-02:31:42.918 cf1 Level-0 table #195: started
+2025/10/19-02:31:42.954 cf1 Level-0 table #195: 2208054 bytes OK
+2025/10/19-02:31:42.957 cf1 Delete type=0 #192
+2025/10/19-02:31:47.254 cf2 Level-0 table #197: started
+2025/10/19-02:31:47.278 cf2 Level-0 table #197: 2207837 bytes OK
+2025/10/19-02:31:47.281 cf2 Delete type=0 #194
+2025/10/19-02:31:59.650 cf2 Level-0 table #199: started
+2025/10/19-02:31:59.669 cf2 Level-0 table #199: 2208307 bytes OK
+2025/10/19-02:31:59.671 cf2 Delete type=0 #196
+2025/10/19-02:31:59.671 cf2 Compacting 4@0 + 1@1 files
+2025/10/19-02:31:59.702 cf2 Generated table #200@0: 2 keys, 1104406 bytes
+2025/10/19-02:31:59.702 cf2 Compacted 4@0 + 1@1 files => 1104406 bytes
+2025/10/19-02:31:59.707 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/19-02:31:59.707 cf2 Delete type=2 #199
+2025/10/19-02:31:59.707 cf2 Delete type=2 #190
+2025/10/19-02:31:59.707 cf2 Delete type=2 #197
+2025/10/19-02:31:59.707 cf2 Delete type=2 #195
+2025/10/19-02:31:59.707 cf2 Delete type=2 #193
+2025/10/19-02:32:35.002 cf2 Level-0 table #202: started
+2025/10/19-02:32:35.029 cf2 Level-0 table #202: 2208751 bytes OK
+2025/10/19-02:32:35.034 cf2 Delete type=0 #198
+2025/10/19-02:33:16.639 cf2 Level-0 table #204: started
+2025/10/19-02:33:16.670 cf2 Level-0 table #204: 2208836 bytes OK
+2025/10/19-02:33:16.672 cf2 Delete type=0 #201
+2025/10/19-02:33:29.003 cf2 Level-0 table #206: started
+2025/10/19-02:33:29.038 cf2 Level-0 table #206: 2208723 bytes OK
+2025/10/19-02:33:29.040 cf2 Delete type=0 #203
+2025/10/19-02:42:05.003 cf2 Level-0 table #208: started
+2025/10/19-02:42:05.035 cf2 Level-0 table #208: 2212093 bytes OK
+2025/10/19-02:42:05.038 cf2 Delete type=0 #205
+2025/10/19-02:42:05.038 cf2 Compacting 4@0 + 1@1 files
+2025/10/19-02:42:05.078 cf2 Generated table #209@0: 2 keys, 1104587 bytes
+2025/10/19-02:42:05.078 cf2 Compacted 4@0 + 1@1 files => 1104587 bytes
+2025/10/19-02:42:05.081 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/19-02:42:05.081 cf2 Delete type=2 #208
+2025/10/19-02:42:05.081 cf2 Delete type=2 #202
+2025/10/19-02:42:05.081 cf2 Delete type=2 #200
+2025/10/19-02:42:05.081 cf2 Delete type=2 #204
+2025/10/19-02:42:05.082 cf2 Delete type=2 #206
+2025/10/19-02:58:40.246 cf2 Level-0 table #211: started
+2025/10/19-02:58:40.273 cf2 Level-0 table #211: 2215128 bytes OK
+2025/10/19-02:58:40.275 cf2 Delete type=0 #207
+2025/10/19-03:04:56.870 cf2 Level-0 table #213: started
+2025/10/19-03:04:57.122 cf2 Level-0 table #213: 2211189 bytes OK
+2025/10/19-03:04:57.124 cf2 Delete type=0 #210
+2025/10/19-03:07:15.765 cf2 Level-0 table #215: started
+2025/10/19-03:07:15.808 cf2 Level-0 table #215: 2209578 bytes OK
+2025/10/19-03:07:15.810 cf2 Delete type=0 #212
+2025/10/19-03:07:40.472 cf2 Level-0 table #217: started
+2025/10/19-03:07:40.498 cf2 Level-0 table #217: 2208881 bytes OK
+2025/10/19-03:07:40.501 cf2 Delete type=0 #214
+2025/10/19-03:07:40.501 cf2 Compacting 4@0 + 1@1 files
+2025/10/19-03:07:40.533 cf2 Generated table #218@0: 2 keys, 1104624 bytes
+2025/10/19-03:07:40.533 cf2 Compacted 4@0 + 1@1 files => 1104624 bytes
+2025/10/19-03:07:40.535 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/19-03:07:40.536 cf2 Delete type=2 #209
+2025/10/19-03:07:40.536 cf2 Delete type=2 #213
+2025/10/19-03:07:40.536 cf2 Delete type=2 #217
+2025/10/19-03:07:40.536 cf2 Delete type=2 #215
+2025/10/19-03:07:40.536 cf2 Delete type=2 #211
+2025/10/19-03:13:30.483 cf2 Level-0 table #220: started
+2025/10/19-03:13:30.508 cf2 Level-0 table #220: 2211481 bytes OK
+2025/10/19-03:13:30.510 cf2 Delete type=0 #216
+2025/10/19-03:13:35.006 cf2 Level-0 table #222: started
+2025/10/19-03:13:35.040 cf2 Level-0 table #222: 2209140 bytes OK
+2025/10/19-03:13:35.042 cf2 Delete type=0 #219
+2025/10/19-08:42:00.009 cf2 Level-0 table #224: started
+2025/10/19-08:42:00.054 cf2 Level-0 table #224: 2221289 bytes OK
+2025/10/19-08:42:00.057 cf2 Delete type=0 #221
+2025/10/19-08:44:25.328 cf2 Level-0 table #226: started
+2025/10/19-08:44:25.364 cf2 Level-0 table #226: 2210316 bytes OK
+2025/10/19-08:44:25.366 cf2 Delete type=0 #223
+2025/10/19-08:44:25.368 cf2 Compacting 4@0 + 1@1 files
+2025/10/19-08:44:25.416 cf2 Generated table #227@0: 2 keys, 1104944 bytes
+2025/10/19-08:44:25.416 cf2 Compacted 4@0 + 1@1 files => 1104944 bytes
+2025/10/19-08:44:25.418 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/19-08:44:25.418 cf2 Delete type=2 #224
+2025/10/19-08:44:25.418 cf2 Delete type=2 #220
+2025/10/19-08:44:25.418 cf2 Delete type=2 #226
+2025/10/19-08:44:25.418 cf2 Delete type=2 #222
+2025/10/19-08:44:25.418 cf2 Delete type=2 #218
+2025/10/19-08:44:35.002 cf2 Level-0 table #229: started
+2025/10/19-08:44:35.034 cf2 Level-0 table #229: 2209160 bytes OK
+2025/10/19-08:44:35.036 cf2 Delete type=0 #225
+2025/10/19-08:44:50.002 cf2 Level-0 table #231: started
+2025/10/19-08:44:50.042 cf2 Level-0 table #231: 2209620 bytes OK
+2025/10/19-08:44:50.046 cf2 Delete type=0 #228
+2025/10/19-09:00:35.006 cf2 Level-0 table #233: started
+2025/10/19-09:00:35.062 cf2 Level-0 table #233: 2215912 bytes OK
+2025/10/19-09:00:35.065 cf2 Delete type=0 #230
+2025/10/19-09:02:42.023 cf2 Level-0 table #235: started
+2025/10/19-09:02:42.062 cf2 Level-0 table #235: 2210650 bytes OK
+2025/10/19-09:02:42.064 cf2 Delete type=0 #232
+2025/10/19-09:02:42.065 cf2 Compacting 4@0 + 1@1 files
+2025/10/19-09:02:42.129 cf2 Generated table #236@0: 2 keys, 1105203 bytes
+2025/10/19-09:02:42.129 cf2 Compacted 4@0 + 1@1 files => 1105203 bytes
+2025/10/19-09:02:42.130 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/19-09:02:42.131 cf2 Delete type=2 #235
+2025/10/19-09:02:42.131 cf2 Delete type=2 #231
+2025/10/19-09:02:42.131 cf2 Delete type=2 #233
+2025/10/19-09:02:42.131 cf2 Delete type=2 #229
+2025/10/19-09:02:42.131 cf2 Delete type=2 #227
+2025/10/19-09:08:50.003 cf2 Level-0 table #238: started
+2025/10/19-09:08:50.035 cf2 Level-0 table #238: 2212239 bytes OK
+2025/10/19-09:08:50.037 cf2 Delete type=0 #234
+2025/10/19-09:14:05.003 cf2 Level-0 table #240: started
+2025/10/19-09:14:05.034 cf2 Level-0 table #240: 2211853 bytes OK
+2025/10/19-09:14:05.036 cf2 Delete type=0 #237
+2025/10/19-09:37:18.974 cf2 Level-0 table #242: started
+2025/10/19-09:37:19.010 cf2 Level-0 table #242: 2218979 bytes OK
+2025/10/19-09:37:19.012 cf2 Delete type=0 #239
+2025/10/19-09:37:35.002 cf2 Level-0 table #244: started
+2025/10/19-09:37:35.047 cf2 Level-0 table #244: 2209805 bytes OK
+2025/10/19-09:37:35.049 cf2 Delete type=0 #241
+2025/10/19-09:37:35.050 cf2 Compacting 4@0 + 1@1 files
+2025/10/19-09:37:35.094 cf2 Generated table #245@0: 2 keys, 1105069 bytes
+2025/10/19-09:37:35.094 cf2 Compacted 4@0 + 1@1 files => 1105069 bytes
+2025/10/19-09:37:35.095 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/19-09:37:35.096 cf2 Delete type=2 #244
+2025/10/19-09:37:35.096 cf2 Delete type=2 #236
+2025/10/19-09:37:35.096 cf2 Delete type=2 #242
+2025/10/19-09:37:35.096 cf2 Delete type=2 #238
+2025/10/19-09:37:35.096 cf2 Delete type=2 #240
+2025/10/19-11:37:35.006 cf2 Level-0 table #247: started
+2025/10/19-11:37:35.249 cf2 Level-0 table #247: 2256819 bytes OK
+2025/10/19-11:37:35.252 cf2 Delete type=0 #243
+2025/10/19-11:39:48.154 cf2 Level-0 table #249: started
+2025/10/19-11:39:48.181 cf2 Level-0 table #249: 2210608 bytes OK
+2025/10/19-11:39:48.183 cf2 Delete type=0 #246
+2025/10/19-11:40:20.003 cf2 Level-0 table #251: started
+2025/10/19-11:40:20.029 cf2 Level-0 table #251: 2210084 bytes OK
+2025/10/19-11:40:20.031 cf2 Delete type=0 #248
+2025/10/19-11:40:42.794 cf2 Level-0 table #253: started
+2025/10/19-11:40:42.821 cf2 Level-0 table #253: 2210136 bytes OK
+2025/10/19-11:40:42.823 cf2 Delete type=0 #250
+2025/10/19-11:40:42.823 cf2 Compacting 4@0 + 1@1 files
+2025/10/19-11:40:42.854 cf2 Generated table #254@0: 2 keys, 1105240 bytes
+2025/10/19-11:40:42.854 cf2 Compacted 4@0 + 1@1 files => 1105240 bytes
+2025/10/19-11:40:42.855 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/19-11:40:42.855 cf2 Delete type=2 #253
+2025/10/19-11:40:42.855 cf2 Delete type=2 #245
+2025/10/19-11:40:42.856 cf2 Delete type=2 #251
+2025/10/19-11:40:42.856 cf2 Delete type=2 #249
+2025/10/19-11:40:42.856 cf2 Delete type=2 #247
+2025/10/19-11:41:14.294 cf2 Level-0 table #256: started
+2025/10/19-11:41:14.314 cf2 Level-0 table #256: 2210174 bytes OK
+2025/10/19-11:41:14.316 cf2 Delete type=0 #252
+2025/10/19-11:41:50.007 cf2 Level-0 table #258: started
+2025/10/19-11:41:50.064 cf2 Level-0 table #258: 2210106 bytes OK
+2025/10/19-11:41:50.067 cf2 Delete type=0 #255
+2025/10/19-11:42:00.005 cf2 Level-0 table #260: started
+2025/10/19-11:42:00.029 cf2 Level-0 table #260: 2210065 bytes OK
+2025/10/19-11:42:00.031 cf2 Delete type=0 #257
+2025/10/19-11:42:49.967 cf2 Level-0 table #262: started
+2025/10/19-11:42:50.007 cf2 Level-0 table #262: 2210201 bytes OK
+2025/10/19-11:42:50.012 cf2 Delete type=0 #259
+2025/10/19-11:42:50.013 cf2 Compacting 4@0 + 1@1 files
+2025/10/19-11:42:50.058 cf2 Generated table #263@0: 2 keys, 1105243 bytes
+2025/10/19-11:42:50.059 cf2 Compacted 4@0 + 1@1 files => 1105243 bytes
+2025/10/19-11:42:50.061 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/19-11:42:50.062 cf2 Delete type=2 #254
+2025/10/19-11:42:50.062 cf2 Delete type=2 #260
+2025/10/19-11:42:50.062 cf2 Delete type=2 #258
+2025/10/19-11:42:50.062 cf2 Delete type=2 #256
+2025/10/19-11:42:50.062 cf2 Delete type=2 #262
+2025/10/19-11:44:41.951 cf2 Level-0 table #265: started
+2025/10/19-11:44:41.978 cf2 Level-0 table #265: 2210942 bytes OK
+2025/10/19-11:44:41.980 cf2 Delete type=0 #261
+2025/10/19-11:45:00.008 cf2 Level-0 table #267: started
+2025/10/19-11:45:00.029 cf2 Level-0 table #267: 2210263 bytes OK
+2025/10/19-11:45:00.031 cf2 Delete type=0 #264
+2025/10/19-11:45:20.005 cf2 Level-0 table #269: started
+2025/10/19-11:45:20.061 cf2 Level-0 table #269: 2210306 bytes OK
+2025/10/19-11:45:20.063 cf2 Delete type=0 #266
+2025/10/19-11:46:00.003 cf2 Level-0 table #271: started
+2025/10/19-11:46:00.028 cf2 Level-0 table #271: 2210350 bytes OK
+2025/10/19-11:46:00.031 cf2 Delete type=0 #268
+2025/10/19-11:46:00.033 cf2 Compacting 4@0 + 1@1 files
+2025/10/19-11:46:00.080 cf2 Generated table #272@0: 2 keys, 1105324 bytes
+2025/10/19-11:46:00.080 cf2 Compacted 4@0 + 1@1 files => 1105324 bytes
+2025/10/19-11:46:00.082 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/19-11:46:00.082 cf2 Delete type=2 #267
+2025/10/19-11:46:00.082 cf2 Delete type=2 #271
+2025/10/19-11:46:00.082 cf2 Delete type=2 #263
+2025/10/19-11:46:00.082 cf2 Delete type=2 #269
+2025/10/19-11:46:00.082 cf2 Delete type=2 #265
+2025/10/19-11:46:11.879 cf2 Level-0 table #274: started
+2025/10/19-11:46:11.908 cf2 Level-0 table #274: 2210317 bytes OK
+2025/10/19-11:46:11.910 cf2 Delete type=0 #270
+2025/10/19-12:01:30.278 cf2 Level-0 table #276: started
+2025/10/19-12:01:30.308 cf2 Level-0 table #276: 2216137 bytes OK
+2025/10/19-12:01:30.310 cf2 Delete type=0 #273
+2025/10/19-16:00:24.142 cf2 Level-0 table #278: started
+2025/10/19-16:00:24.171 cf2 Level-0 table #278: 2304202 bytes OK
+2025/10/19-16:00:24.174 cf2 Delete type=0 #275
+2025/10/19-18:56:35.007 cf2 Level-0 table #280: started
+2025/10/19-18:56:35.060 cf2 Level-0 table #280: 2279600 bytes OK
+2025/10/19-18:56:35.065 cf2 Delete type=0 #277
+2025/10/19-18:56:35.068 cf2 Compacting 4@0 + 1@1 files
+2025/10/19-18:56:35.117 cf2 Generated table #281@0: 2 keys, 1105502 bytes
+2025/10/19-18:56:35.117 cf2 Compacted 4@0 + 1@1 files => 1105502 bytes
+2025/10/19-18:56:35.119 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/19-18:56:35.119 cf2 Delete type=2 #280
+2025/10/19-18:56:35.119 cf2 Delete type=2 #278
+2025/10/19-18:56:35.119 cf2 Delete type=2 #272
+2025/10/19-18:56:35.119 cf2 Delete type=2 #276
+2025/10/19-18:56:35.119 cf2 Delete type=2 #274
+2025/10/19-19:39:05.037 cf2 Level-0 table #283: started
+2025/10/19-19:39:05.070 cf2 Level-0 table #283: 2227361 bytes OK
+2025/10/19-19:39:05.075 cf2 Delete type=0 #279
+2025/10/19-19:39:12.417 cf2 Level-0 table #285: started
+2025/10/19-19:39:12.455 cf2 Level-0 table #285: 2210653 bytes OK
+2025/10/19-19:39:12.457 cf2 Delete type=0 #282
+2025/10/19-19:39:16.774 cf2 Level-0 table #287: started
+2025/10/19-19:39:16.795 cf2 Level-0 table #287: 2210231 bytes OK
+2025/10/19-19:39:16.797 cf2 Delete type=0 #284
+2025/10/20-02:31:29.193 cf2 Level-0 table #289: started
+2025/10/20-02:31:29.247 cf2 Level-0 table #289: 1267432 bytes OK
+2025/10/20-02:31:29.252 cf2 Delete type=0 #286
+2025/10/20-02:31:29.256 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-02:31:29.357 cf2 Generated table #290@0: 2 keys, 1105505 bytes
+2025/10/20-02:31:29.358 cf2 Compacted 4@0 + 1@1 files => 1105505 bytes
+2025/10/20-02:31:29.359 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-02:31:29.360 cf2 Delete type=2 #289
+2025/10/20-02:31:29.360 cf2 Delete type=2 #287
+2025/10/20-02:31:29.360 cf2 Delete type=2 #283
+2025/10/20-02:31:29.360 cf2 Delete type=2 #285
+2025/10/20-02:31:29.360 cf2 Delete type=2 #281
+2025/10/20-02:34:05.003 cf2 Level-0 table #292: started
+2025/10/20-02:34:05.044 cf2 Level-0 table #292: 2211356 bytes OK
+2025/10/20-02:34:05.046 cf2 Delete type=0 #288
+2025/10/20-02:34:26.854 cf2 Level-0 table #294: started
+2025/10/20-02:34:26.916 cf2 Level-0 table #294: 2210821 bytes OK
+2025/10/20-02:34:26.922 cf2 Delete type=0 #291
+2025/10/20-02:34:35.009 cf2 Level-0 table #296: started
+2025/10/20-02:34:35.035 cf2 Level-0 table #296: 2210694 bytes OK
+2025/10/20-02:34:35.040 cf2 Delete type=0 #293
+2025/10/20-02:34:42.151 cfe Level-0 table #298: started
+2025/10/20-02:34:42.323 cfe Level-0 table #298: 2211326 bytes OK
+2025/10/20-02:34:42.333 cfe Delete type=0 #295
+2025/10/20-02:34:42.336 cfe Compacting 4@0 + 1@1 files
+2025/10/20-02:34:42.522 cfe Generated table #299@0: 2 keys, 1105887 bytes
+2025/10/20-02:34:42.523 cfe Compacted 4@0 + 1@1 files => 1105887 bytes
+2025/10/20-02:34:42.538 cfe compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-02:34:42.539 cfe Delete type=2 #290
+2025/10/20-02:34:42.539 cfe Delete type=2 #296
+2025/10/20-02:34:42.539 cfe Delete type=2 #298
+2025/10/20-02:34:42.539 cfe Delete type=2 #294
+2025/10/20-02:34:42.539 cfe Delete type=2 #292
+2025/10/20-02:34:50.012 cf1 Level-0 table #301: started
+2025/10/20-02:34:50.068 cf1 Level-0 table #301: 2211335 bytes OK
+2025/10/20-02:34:50.073 cf1 Delete type=0 #297
+2025/10/20-02:38:00.010 cf1 Level-0 table #303: started
+2025/10/20-02:38:00.068 cf1 Level-0 table #303: 2213021 bytes OK
+2025/10/20-02:38:00.072 cf1 Delete type=0 #300
+2025/10/20-02:38:25.473 cf2 Level-0 table #305: started
+2025/10/20-02:38:25.510 cf2 Level-0 table #305: 2212099 bytes OK
+2025/10/20-02:38:25.514 cf2 Delete type=0 #302
+2025/10/20-02:38:30.174 cfc Level-0 table #307: started
+2025/10/20-02:38:30.214 cfc Level-0 table #307: 2211747 bytes OK
+2025/10/20-02:38:30.219 cfc Delete type=0 #304
+2025/10/20-02:38:30.221 cfc Compacting 4@0 + 1@1 files
+2025/10/20-02:38:30.264 cfc Generated table #308@0: 2 keys, 1106246 bytes
+2025/10/20-02:38:30.264 cfc Compacted 4@0 + 1@1 files => 1106246 bytes
+2025/10/20-02:38:30.265 cfc compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-02:38:30.266 cfc Delete type=2 #299
+2025/10/20-02:38:30.266 cfc Delete type=2 #303
+2025/10/20-02:38:30.266 cfc Delete type=2 #307
+2025/10/20-02:38:30.266 cfc Delete type=2 #305
+2025/10/20-02:38:30.266 cfc Delete type=2 #301
+2025/10/20-02:38:39.703 cf2 Level-0 table #310: started
+2025/10/20-02:38:39.752 cf2 Level-0 table #310: 2212171 bytes OK
+2025/10/20-02:38:39.754 cf2 Delete type=0 #306
+2025/10/20-02:38:45.668 cf2 Level-0 table #312: started
+2025/10/20-02:38:45.711 cf2 Level-0 table #312: 2211948 bytes OK
+2025/10/20-02:38:45.714 cf2 Delete type=0 #309
+2025/10/20-02:38:50.156 cf1 Level-0 table #314: started
+2025/10/20-02:38:50.233 cf1 Level-0 table #314: 2212116 bytes OK
+2025/10/20-02:38:50.240 cf1 Delete type=0 #311
+2025/10/20-02:39:00.151 cf2 Level-0 table #316: started
+2025/10/20-02:39:00.267 cf2 Level-0 table #316: 2212707 bytes OK
+2025/10/20-02:39:00.274 cf2 Delete type=0 #313
+2025/10/20-02:39:00.289 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-02:39:00.782 cf2 Generated table #317@0: 2 keys, 1106652 bytes
+2025/10/20-02:39:00.783 cf2 Compacted 4@0 + 1@1 files => 1106652 bytes
+2025/10/20-02:39:00.787 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-02:39:00.787 cf2 Delete type=2 #312
+2025/10/20-02:39:00.788 cf2 Delete type=2 #310
+2025/10/20-02:39:00.788 cf2 Delete type=2 #308
+2025/10/20-02:39:00.788 cf2 Delete type=2 #314
+2025/10/20-02:39:00.788 cf2 Delete type=2 #316
+2025/10/20-02:39:04.088 cf2 Level-0 table #319: started
+2025/10/20-02:39:04.214 cf2 Level-0 table #319: 2213017 bytes OK
+2025/10/20-02:39:04.225 cf2 Delete type=0 #315
+2025/10/20-02:39:20.004 cf2 Level-0 table #321: started
+2025/10/20-02:39:20.055 cf2 Level-0 table #321: 2213111 bytes OK
+2025/10/20-02:39:20.062 cf2 Delete type=0 #318
+2025/10/20-02:41:20.006 cf2 Level-0 table #323: started
+2025/10/20-02:41:20.037 cf2 Level-0 table #323: 2213959 bytes OK
+2025/10/20-02:41:20.041 cf2 Delete type=0 #320
+2025/10/20-02:42:00.013 cf2 Level-0 table #325: started
+2025/10/20-02:42:00.069 cf2 Level-0 table #325: 2213464 bytes OK
+2025/10/20-02:42:00.073 cf2 Delete type=0 #322
+2025/10/20-02:42:00.075 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-02:42:00.170 cf2 Generated table #326@0: 2 keys, 1106894 bytes
+2025/10/20-02:42:00.170 cf2 Compacted 4@0 + 1@1 files => 1106894 bytes
+2025/10/20-02:42:00.172 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-02:42:00.173 cf2 Delete type=2 #321
+2025/10/20-02:42:00.173 cf2 Delete type=2 #323
+2025/10/20-02:42:00.173 cf2 Delete type=2 #317
+2025/10/20-02:42:00.173 cf2 Delete type=2 #319
+2025/10/20-02:42:00.173 cf2 Delete type=2 #325
+2025/10/20-02:46:38.881 cfc Level-0 table #328: started
+2025/10/20-02:46:38.930 cfc Level-0 table #328: 2215212 bytes OK
+2025/10/20-02:46:38.936 cfc Delete type=0 #324
+2025/10/20-02:47:30.880 cf2 Level-0 table #330: started
+2025/10/20-02:47:30.921 cf2 Level-0 table #330: 2213670 bytes OK
+2025/10/20-02:47:30.925 cf2 Delete type=0 #327
+2025/10/20-03:07:33.756 cf2 Level-0 table #332: started
+2025/10/20-03:07:33.795 cf2 Level-0 table #332: 2221352 bytes OK
+2025/10/20-03:07:33.799 cf2 Delete type=0 #329
+2025/10/20-03:08:11.627 cf2 Level-0 table #334: started
+2025/10/20-03:08:11.672 cf2 Level-0 table #334: 2213648 bytes OK
+2025/10/20-03:08:11.676 cf2 Delete type=0 #331
+2025/10/20-03:08:11.680 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-03:08:11.762 cf2 Generated table #335@0: 2 keys, 1106957 bytes
+2025/10/20-03:08:11.763 cf2 Compacted 4@0 + 1@1 files => 1106957 bytes
+2025/10/20-03:08:11.765 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-03:08:11.765 cf2 Delete type=2 #326
+2025/10/20-03:08:11.765 cf2 Delete type=2 #334
+2025/10/20-03:08:11.766 cf2 Delete type=2 #330
+2025/10/20-03:08:11.766 cf2 Delete type=2 #332
+2025/10/20-03:08:11.766 cf2 Delete type=2 #328
+2025/10/20-03:12:55.133 cf2 Level-0 table #337: started
+2025/10/20-03:12:55.197 cf2 Level-0 table #337: 2215372 bytes OK
+2025/10/20-03:12:55.202 cf2 Delete type=0 #333
+2025/10/20-03:13:00.021 cf1 Level-0 table #339: started
+2025/10/20-03:13:00.098 cf1 Level-0 table #339: 2213331 bytes OK
+2025/10/20-03:13:00.106 cf1 Delete type=0 #336
+2025/10/20-03:13:08.716 cf2 Level-0 table #341: started
+2025/10/20-03:13:08.789 cf2 Level-0 table #341: 2213767 bytes OK
+2025/10/20-03:13:08.797 cf2 Delete type=0 #338
+2025/10/20-03:23:20.003 cf2 Level-0 table #343: started
+2025/10/20-03:23:20.038 cf2 Level-0 table #343: 2217793 bytes OK
+2025/10/20-03:23:20.041 cf2 Delete type=0 #340
+2025/10/20-03:23:20.043 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-03:23:20.087 cf2 Generated table #344@0: 2 keys, 1107179 bytes
+2025/10/20-03:23:20.087 cf2 Compacted 4@0 + 1@1 files => 1107179 bytes
+2025/10/20-03:23:20.089 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-03:23:20.089 cf2 Delete type=2 #339
+2025/10/20-03:23:20.090 cf2 Delete type=2 #343
+2025/10/20-03:23:20.090 cf2 Delete type=2 #335
+2025/10/20-03:23:20.090 cf2 Delete type=2 #341
+2025/10/20-03:23:20.090 cf2 Delete type=2 #337
+2025/10/20-03:23:32.011 cf2 Level-0 table #346: started
+2025/10/20-03:23:32.079 cf2 Level-0 table #346: 2213963 bytes OK
+2025/10/20-03:23:32.083 cf2 Delete type=0 #342
+2025/10/20-03:28:49.854 cf2 Level-0 table #348: started
+2025/10/20-03:28:49.884 cf2 Level-0 table #348: 2215795 bytes OK
+2025/10/20-03:28:49.886 cf2 Delete type=0 #345
+2025/10/20-03:44:11.863 cf2 Level-0 table #350: started
+2025/10/20-03:44:11.906 cf2 Level-0 table #350: 2219967 bytes OK
+2025/10/20-03:44:11.909 cf2 Delete type=0 #347
+2025/10/20-03:51:50.002 cf2 Level-0 table #352: started
+2025/10/20-03:51:50.030 cf2 Level-0 table #352: 2216759 bytes OK
+2025/10/20-03:51:50.033 cf2 Delete type=0 #349
+2025/10/20-03:51:50.034 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-03:51:50.074 cf2 Generated table #353@0: 2 keys, 1107167 bytes
+2025/10/20-03:51:50.074 cf2 Compacted 4@0 + 1@1 files => 1107167 bytes
+2025/10/20-03:51:50.076 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-03:51:50.076 cf2 Delete type=2 #344
+2025/10/20-03:51:50.076 cf2 Delete type=2 #352
+2025/10/20-03:51:50.076 cf2 Delete type=2 #348
+2025/10/20-03:51:50.076 cf2 Delete type=2 #346
+2025/10/20-03:51:50.076 cf2 Delete type=2 #350
+2025/10/20-03:54:50.004 cf2 Level-0 table #355: started
+2025/10/20-03:54:50.049 cf2 Level-0 table #355: 2215163 bytes OK
+2025/10/20-03:54:50.053 cf2 Delete type=0 #351
+2025/10/20-04:04:20.033 cf2 Level-0 table #357: started
+2025/10/20-04:04:20.101 cf2 Level-0 table #357: 2217670 bytes OK
+2025/10/20-04:04:20.106 cf2 Delete type=0 #354
+2025/10/20-04:04:46.768 cf2 Level-0 table #359: started
+2025/10/20-04:04:46.905 cf2 Level-0 table #359: 2214262 bytes OK
+2025/10/20-04:04:46.909 cf2 Delete type=0 #356
+2025/10/20-04:04:52.645 cf2 Level-0 table #361: started
+2025/10/20-04:04:52.716 cf2 Level-0 table #361: 2214421 bytes OK
+2025/10/20-04:04:52.731 cf2 Delete type=0 #358
+2025/10/20-04:04:52.741 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-04:04:52.952 cf2 Generated table #362@0: 2 keys, 1107456 bytes
+2025/10/20-04:04:52.953 cf2 Compacted 4@0 + 1@1 files => 1107456 bytes
+2025/10/20-04:04:52.963 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-04:04:52.964 cf2 Delete type=2 #359
+2025/10/20-04:04:52.964 cf2 Delete type=2 #353
+2025/10/20-04:04:52.964 cf2 Delete type=2 #361
+2025/10/20-04:04:52.964 cf2 Delete type=2 #355
+2025/10/20-04:04:52.968 cf2 Delete type=2 #357
+2025/10/20-04:05:00.048 cf1 Level-0 table #364: started
+2025/10/20-04:05:00.120 cf1 Level-0 table #364: 2214447 bytes OK
+2025/10/20-04:05:00.125 cf1 Delete type=0 #360
+2025/10/20-04:05:10.895 cfc Level-0 table #366: started
+2025/10/20-04:05:10.952 cfc Level-0 table #366: 2214885 bytes OK
+2025/10/20-04:05:10.956 cfc Delete type=0 #363
+2025/10/20-04:05:35.011 cf2 Level-0 table #368: started
+2025/10/20-04:05:35.074 cf2 Level-0 table #368: 2214743 bytes OK
+2025/10/20-04:05:35.078 cf2 Delete type=0 #365
+2025/10/20-04:06:59.842 cf2 Level-0 table #370: started
+2025/10/20-04:06:59.950 cf2 Level-0 table #370: 2214954 bytes OK
+2025/10/20-04:06:59.957 cf2 Delete type=0 #367
+2025/10/20-04:06:59.961 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-04:07:00.057 cf2 Generated table #371@0: 2 keys, 1107536 bytes
+2025/10/20-04:07:00.057 cf2 Compacted 4@0 + 1@1 files => 1107536 bytes
+2025/10/20-04:07:00.059 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-04:07:00.061 cf2 Delete type=2 #370
+2025/10/20-04:07:00.061 cf2 Delete type=2 #366
+2025/10/20-04:07:00.061 cf2 Delete type=2 #368
+2025/10/20-04:07:00.062 cf2 Delete type=2 #362
+2025/10/20-04:07:00.062 cf2 Delete type=2 #364
+2025/10/20-04:07:05.027 cf2 Level-0 table #373: started
+2025/10/20-04:07:05.274 cf2 Level-0 table #373: 2214773 bytes OK
+2025/10/20-04:07:05.279 cf2 Delete type=0 #369
+2025/10/20-04:07:34.123 cfc Level-0 table #375: started
+2025/10/20-04:07:34.182 cfc Level-0 table #375: 2214876 bytes OK
+2025/10/20-04:07:34.189 cfc Delete type=0 #372
+2025/10/20-04:07:59.906 cf2 Level-0 table #377: started
+2025/10/20-04:07:59.950 cf2 Level-0 table #377: 2214793 bytes OK
+2025/10/20-04:07:59.956 cf2 Delete type=0 #374
+2025/10/20-04:09:05.005 cfc Level-0 table #379: started
+2025/10/20-04:09:05.038 cfc Level-0 table #379: 2214966 bytes OK
+2025/10/20-04:09:05.042 cfc Delete type=0 #376
+2025/10/20-04:09:05.045 cfc Compacting 4@0 + 1@1 files
+2025/10/20-04:09:05.103 cfc Generated table #380@0: 2 keys, 1107620 bytes
+2025/10/20-04:09:05.103 cfc Compacted 4@0 + 1@1 files => 1107620 bytes
+2025/10/20-04:09:05.105 cfc compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-04:09:05.105 cfc Delete type=2 #373
+2025/10/20-04:09:05.105 cfc Delete type=2 #371
+2025/10/20-04:09:05.105 cfc Delete type=2 #377
+2025/10/20-04:09:05.105 cfc Delete type=2 #375
+2025/10/20-04:09:05.105 cfc Delete type=2 #379
+2025/10/20-04:09:20.014 cf2 Level-0 table #382: started
+2025/10/20-04:09:20.080 cf2 Level-0 table #382: 2214816 bytes OK
+2025/10/20-04:09:20.085 cf2 Delete type=0 #378
+2025/10/20-04:09:36.021 cf2 Level-0 table #384: started
+2025/10/20-04:09:36.151 cf2 Level-0 table #384: 2214684 bytes OK
+2025/10/20-04:09:36.154 cf2 Delete type=0 #381
+2025/10/20-04:10:20.177 cf2 Level-0 table #386: started
+2025/10/20-04:10:20.242 cf2 Level-0 table #386: 2214730 bytes OK
+2025/10/20-04:10:20.255 cf2 Delete type=0 #383
+2025/10/20-04:10:26.358 cf2 Level-0 table #388: started
+2025/10/20-04:10:26.432 cf2 Level-0 table #388: 2214519 bytes OK
+2025/10/20-04:10:26.439 cf2 Delete type=0 #385
+2025/10/20-04:10:26.444 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-04:10:26.560 cf2 Generated table #389@0: 2 keys, 1107394 bytes
+2025/10/20-04:10:26.562 cf2 Compacted 4@0 + 1@1 files => 1107394 bytes
+2025/10/20-04:10:26.566 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-04:10:26.569 cf2 Delete type=2 #386
+2025/10/20-04:10:26.570 cf2 Delete type=2 #380
+2025/10/20-04:10:26.570 cf2 Delete type=2 #382
+2025/10/20-04:10:26.570 cf2 Delete type=2 #384
+2025/10/20-04:10:26.570 cf2 Delete type=2 #388
+2025/10/20-04:10:35.009 cfc Level-0 table #391: started
+2025/10/20-04:10:35.056 cfc Level-0 table #391: 2214010 bytes OK
+2025/10/20-04:10:35.058 cfc Delete type=0 #387
+2025/10/20-04:13:16.915 cf2 Level-0 table #393: started
+2025/10/20-04:13:16.960 cf2 Level-0 table #393: 2215282 bytes OK
+2025/10/20-04:13:16.964 cf2 Delete type=0 #390
+2025/10/20-04:13:20.019 cf1 Level-0 table #395: started
+2025/10/20-04:13:20.104 cf1 Level-0 table #395: 2214003 bytes OK
+2025/10/20-04:13:20.108 cf1 Delete type=0 #392
+2025/10/20-04:17:20.013 cf1 Level-0 table #397: started
+2025/10/20-04:17:20.079 cf1 Level-0 table #397: 2215764 bytes OK
+2025/10/20-04:17:20.083 cf1 Delete type=0 #394
+2025/10/20-04:17:20.085 cf1 Compacting 4@0 + 1@1 files
+2025/10/20-04:17:20.179 cf1 Generated table #398@0: 2 keys, 1107430 bytes
+2025/10/20-04:17:20.180 cf1 Compacted 4@0 + 1@1 files => 1107430 bytes
+2025/10/20-04:17:20.183 cf1 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-04:17:20.184 cf1 Delete type=2 #397
+2025/10/20-04:17:20.185 cf1 Delete type=2 #393
+2025/10/20-04:17:20.185 cf1 Delete type=2 #391
+2025/10/20-04:17:20.185 cf1 Delete type=2 #395
+2025/10/20-04:17:20.185 cf1 Delete type=2 #389
+2025/10/20-16:02:41.674 cf2 Level-0 table #400: started
+2025/10/20-16:02:41.734 cf2 Level-0 table #400: 2219619 bytes OK
+2025/10/20-16:02:41.737 cf2 Delete type=0 #396
+2025/10/20-16:02:47.899 cfc Level-0 table #402: started
+2025/10/20-16:02:47.919 cfc Level-0 table #402: 2214261 bytes OK
+2025/10/20-16:02:47.922 cfc Delete type=0 #399
+2025/10/20-16:03:00.007 cf2 Level-0 table #404: started
+2025/10/20-16:03:00.043 cf2 Level-0 table #404: 2214572 bytes OK
+2025/10/20-16:03:00.046 cf2 Delete type=0 #401
+2025/10/20-17:53:00.003 cf2 Level-0 table #406: started
+2025/10/20-17:53:00.035 cf2 Level-0 table #406: 2257589 bytes OK
+2025/10/20-17:53:00.038 cf2 Delete type=0 #403
+2025/10/20-17:53:00.039 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-17:53:00.072 cf2 Generated table #407@0: 2 keys, 1107451 bytes
+2025/10/20-17:53:00.073 cf2 Compacted 4@0 + 1@1 files => 1107451 bytes
+2025/10/20-17:53:00.074 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-17:53:00.074 cf2 Delete type=2 #406
+2025/10/20-17:53:00.074 cf2 Delete type=2 #398
+2025/10/20-17:53:00.074 cf2 Delete type=2 #402
+2025/10/20-17:53:00.074 cf2 Delete type=2 #400
+2025/10/20-17:53:00.074 cf2 Delete type=2 #404
+2025/10/20-18:02:20.005 cf2 Level-0 table #409: started
+2025/10/20-18:02:20.050 cf2 Level-0 table #409: 2218215 bytes OK
+2025/10/20-18:02:20.052 cf2 Delete type=0 #405
+2025/10/20-18:23:14.210 cf2 Level-0 table #411: started
+2025/10/20-18:23:14.454 cf2 Level-0 table #411: 2222786 bytes OK
+2025/10/20-18:23:14.456 cf2 Delete type=0 #408
+2025/10/20-18:25:43.930 cf2 Level-0 table #413: started
+2025/10/20-18:25:43.952 cf2 Level-0 table #413: 2215401 bytes OK
+2025/10/20-18:25:43.955 cf2 Delete type=0 #410
+2025/10/20-18:25:47.956 cf2 Level-0 table #415: started
+2025/10/20-18:25:47.992 cf2 Level-0 table #415: 2214328 bytes OK
+2025/10/20-18:25:47.994 cf2 Delete type=0 #412
+2025/10/20-18:25:47.995 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-18:25:48.045 cf2 Generated table #416@0: 2 keys, 1107541 bytes
+2025/10/20-18:25:48.045 cf2 Compacted 4@0 + 1@1 files => 1107541 bytes
+2025/10/20-18:25:48.047 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-18:25:48.047 cf2 Delete type=2 #415
+2025/10/20-18:25:48.047 cf2 Delete type=2 #413
+2025/10/20-18:25:48.047 cf2 Delete type=2 #407
+2025/10/20-18:25:48.047 cf2 Delete type=2 #409
+2025/10/20-18:25:48.047 cf2 Delete type=2 #411
+2025/10/20-18:45:58.300 cf2 Level-0 table #418: started
+2025/10/20-18:45:58.333 cf2 Level-0 table #418: 2222475 bytes OK
+2025/10/20-18:45:58.336 cf2 Delete type=0 #414
+2025/10/20-18:46:26.246 cf2 Level-0 table #420: started
+2025/10/20-18:46:26.275 cf2 Level-0 table #420: 2215038 bytes OK
+2025/10/20-18:46:26.277 cf2 Delete type=0 #417
+2025/10/20-18:48:11.310 cfc Level-0 table #422: started
+2025/10/20-18:48:11.350 cfc Level-0 table #422: 2215409 bytes OK
+2025/10/20-18:48:11.353 cfc Delete type=0 #419
+2025/10/20-18:51:33.335 cf2 Level-0 table #424: started
+2025/10/20-18:51:33.357 cf2 Level-0 table #424: 2215838 bytes OK
+2025/10/20-18:51:33.360 cf2 Delete type=0 #421
+2025/10/20-18:51:33.360 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-18:51:33.397 cf2 Generated table #425@0: 2 keys, 1107521 bytes
+2025/10/20-18:51:33.397 cf2 Compacted 4@0 + 1@1 files => 1107521 bytes
+2025/10/20-18:51:33.398 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-18:51:33.399 cf2 Delete type=2 #420
+2025/10/20-18:51:33.399 cf2 Delete type=2 #424
+2025/10/20-18:51:33.399 cf2 Delete type=2 #422
+2025/10/20-18:51:33.399 cf2 Delete type=2 #416
+2025/10/20-18:51:33.399 cf2 Delete type=2 #418
+2025/10/20-18:51:50.006 cf1 Level-0 table #427: started
+2025/10/20-18:51:50.035 cf1 Level-0 table #427: 2214553 bytes OK
+2025/10/20-18:51:50.038 cf1 Delete type=0 #423
+2025/10/20-18:52:00.003 cf1 Level-0 table #429: started
+2025/10/20-18:52:00.039 cf1 Level-0 table #429: 2214744 bytes OK
+2025/10/20-18:52:00.042 cf1 Delete type=0 #426
+2025/10/20-18:54:11.339 cf2 Level-0 table #431: started
+2025/10/20-18:54:11.371 cf2 Level-0 table #431: 2215381 bytes OK
+2025/10/20-18:54:11.373 cf2 Delete type=0 #428
+2025/10/20-19:00:00.015 cf1 Level-0 table #433: started
+2025/10/20-19:00:00.054 cf1 Level-0 table #433: 2216538 bytes OK
+2025/10/20-19:00:00.058 cf1 Delete type=0 #430
+2025/10/20-19:00:00.060 cf1 Compacting 4@0 + 1@1 files
+2025/10/20-19:00:00.117 cf1 Generated table #434@0: 2 keys, 1107537 bytes
+2025/10/20-19:00:00.117 cf1 Compacted 4@0 + 1@1 files => 1107537 bytes
+2025/10/20-19:00:00.119 cf1 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-19:00:00.119 cf1 Delete type=2 #429
+2025/10/20-19:00:00.119 cf1 Delete type=2 #431
+2025/10/20-19:00:00.119 cf1 Delete type=2 #427
+2025/10/20-19:00:00.119 cf1 Delete type=2 #433
+2025/10/20-19:00:00.119 cf1 Delete type=2 #425
+2025/10/20-19:00:15.126 cf2 Level-0 table #436: started
+2025/10/20-19:00:15.153 cf2 Level-0 table #436: 2214773 bytes OK
+2025/10/20-19:00:15.155 cf2 Delete type=0 #432
+2025/10/20-19:00:24.119 cf2 Level-0 table #438: started
+2025/10/20-19:00:24.164 cf2 Level-0 table #438: 2214622 bytes OK
+2025/10/20-19:00:24.166 cf2 Delete type=0 #435
+2025/10/20-19:00:34.395 cf2 Level-0 table #440: started
+2025/10/20-19:00:34.432 cf2 Level-0 table #440: 2214143 bytes OK
+2025/10/20-19:00:34.437 cf2 Delete type=0 #437
+2025/10/20-19:00:47.035 cf2 Level-0 table #442: started
+2025/10/20-19:00:47.068 cf2 Level-0 table #442: 2214446 bytes OK
+2025/10/20-19:00:47.070 cf2 Delete type=0 #439
+2025/10/20-19:00:47.071 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-19:00:47.110 cf2 Generated table #443@0: 2 keys, 1107409 bytes
+2025/10/20-19:00:47.110 cf2 Compacted 4@0 + 1@1 files => 1107409 bytes
+2025/10/20-19:00:47.113 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-19:00:47.113 cf2 Delete type=2 #436
+2025/10/20-19:00:47.113 cf2 Delete type=2 #438
+2025/10/20-19:00:47.113 cf2 Delete type=2 #442
+2025/10/20-19:00:47.114 cf2 Delete type=2 #440
+2025/10/20-19:00:47.114 cf2 Delete type=2 #434
+2025/10/20-19:01:00.009 cf2 Level-0 table #445: started
+2025/10/20-19:01:00.045 cf2 Level-0 table #445: 2214373 bytes OK
+2025/10/20-19:01:00.047 cf2 Delete type=0 #441
+2025/10/20-19:10:43.367 cf2 Level-0 table #447: started
+2025/10/20-19:10:43.398 cf2 Level-0 table #447: 2218021 bytes OK
+2025/10/20-19:10:43.400 cf2 Delete type=0 #444
+2025/10/20-19:13:00.007 cf2 Level-0 table #449: started
+2025/10/20-19:13:00.042 cf2 Level-0 table #449: 2215096 bytes OK
+2025/10/20-19:13:00.044 cf2 Delete type=0 #446
+2025/10/20-19:13:05.003 cf2 Level-0 table #451: started
+2025/10/20-19:13:05.029 cf2 Level-0 table #451: 2214244 bytes OK
+2025/10/20-19:13:05.032 cf2 Delete type=0 #448
+2025/10/20-19:13:05.032 cf2 Compacting 4@0 + 1@1 files
+2025/10/20-19:13:05.063 cf2 Generated table #452@0: 2 keys, 1107317 bytes
+2025/10/20-19:13:05.063 cf2 Compacted 4@0 + 1@1 files => 1107317 bytes
+2025/10/20-19:13:05.064 cf2 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/20-19:13:05.064 cf2 Delete type=2 #443
+2025/10/20-19:13:05.064 cf2 Delete type=2 #449
+2025/10/20-19:13:05.064 cf2 Delete type=2 #451
+2025/10/20-19:13:05.064 cf2 Delete type=2 #445
+2025/10/20-19:13:05.064 cf2 Delete type=2 #447
+2025/10/20-20:18:15.743 cf2 Level-0 table #454: started
+2025/10/20-20:18:15.774 cf2 Level-0 table #454: 2239877 bytes OK
+2025/10/20-20:18:15.777 cf2 Delete type=0 #450
+2025/10/20-20:19:35.007 cf2 Level-0 table #456: started
+2025/10/20-20:19:35.065 cf2 Level-0 table #456: 2214503 bytes OK
+2025/10/20-20:19:35.067 cf2 Delete type=0 #453

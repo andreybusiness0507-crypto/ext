@@ -1,0 +1,78 @@
+2025/10/18-02:23:24.486 2218 Reusing MANIFEST /home/phoenixar/.config/google-chrome/Default/Local Extension Settings/nkbihfbeogaeaoehlefnkodbefgpgknn/MANIFEST-000001
+2025/10/18-02:23:24.486 2218 Recovering log #158
+2025/10/18-02:23:24.490 2218 Reusing old log /home/phoenixar/.config/google-chrome/Default/Local Extension Settings/nkbihfbeogaeaoehlefnkodbefgpgknn/000158.log 
+2025/10/18-02:23:29.594 221a Level-0 table #162: started
+2025/10/18-02:23:29.627 221a Level-0 table #162: 2211042 bytes OK
+2025/10/18-02:23:29.631 221a Delete type=0 #158
+2025/10/18-02:23:29.632 221a Compacting 4@0 + 1@1 files
+2025/10/18-02:23:29.696 221a Generated table #163@0: 2 keys, 1104236 bytes
+2025/10/18-02:23:29.697 221a Compacted 4@0 + 1@1 files => 1104236 bytes
+2025/10/18-02:23:29.699 221a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/18-02:23:29.700 221a Delete type=2 #162
+2025/10/18-02:23:29.701 221a Delete type=2 #153
+2025/10/18-02:23:29.701 221a Delete type=2 #157
+2025/10/18-02:23:29.701 221a Delete type=2 #159
+2025/10/18-02:23:29.701 221a Delete type=2 #155
+2025/10/18-02:23:32.475 221a Level-0 table #165: started
+2025/10/18-02:23:32.522 221a Level-0 table #165: 2207718 bytes OK
+2025/10/18-02:23:32.524 221a Delete type=0 #161
+2025/10/18-02:23:50.006 221a Level-0 table #167: started
+2025/10/18-02:23:50.032 221a Level-0 table #167: 2208086 bytes OK
+2025/10/18-02:23:50.034 221a Delete type=0 #164
+2025/10/18-02:23:57.855 221a Level-0 table #169: started
+2025/10/18-02:23:57.882 221a Level-0 table #169: 2208230 bytes OK
+2025/10/18-02:23:57.884 221a Delete type=0 #166
+2025/10/18-02:25:12.250 221a Level-0 table #171: started
+2025/10/18-02:25:12.275 221a Level-0 table #171: 2208478 bytes OK
+2025/10/18-02:25:12.277 221a Delete type=0 #168
+2025/10/18-02:25:12.278 221a Compacting 4@0 + 1@1 files
+2025/10/18-02:25:12.310 221a Generated table #172@0: 2 keys, 1104321 bytes
+2025/10/18-02:25:12.310 221a Compacted 4@0 + 1@1 files => 1104321 bytes
+2025/10/18-02:25:12.312 221a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/18-02:25:12.312 221a Delete type=2 #169
+2025/10/18-02:25:12.312 221a Delete type=2 #163
+2025/10/18-02:25:12.312 221a Delete type=2 #171
+2025/10/18-02:25:12.312 221a Delete type=2 #165
+2025/10/18-02:25:12.312 221a Delete type=2 #167
+2025/10/18-02:25:25.173 221a Level-0 table #174: started
+2025/10/18-02:25:25.203 221a Level-0 table #174: 2208244 bytes OK
+2025/10/18-02:25:25.205 221a Delete type=0 #170
+2025/10/18-02:25:47.762 221a Level-0 table #176: started
+2025/10/18-02:25:47.790 221a Level-0 table #176: 2208354 bytes OK
+2025/10/18-02:25:47.792 221a Delete type=0 #173
+2025/10/18-02:26:00.009 221a Level-0 table #178: started
+2025/10/18-02:26:00.036 221a Level-0 table #178: 2208343 bytes OK
+2025/10/18-02:26:00.039 221a Delete type=0 #175
+2025/10/18-02:26:34.880 221a Level-0 table #180: started
+2025/10/18-02:26:34.907 221a Level-0 table #180: 2208340 bytes OK
+2025/10/18-02:26:34.909 221a Delete type=0 #177
+2025/10/18-02:26:34.909 221a Compacting 4@0 + 1@1 files
+2025/10/18-02:26:34.940 221a Generated table #181@0: 2 keys, 1104329 bytes
+2025/10/18-02:26:34.940 221a Compacted 4@0 + 1@1 files => 1104329 bytes
+2025/10/18-02:26:34.943 221a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/18-02:26:34.943 221a Delete type=2 #176
+2025/10/18-02:26:34.943 221a Delete type=2 #174
+2025/10/18-02:26:34.943 221a Delete type=2 #178
+2025/10/18-02:26:34.943 221a Delete type=2 #172
+2025/10/18-02:26:34.943 221a Delete type=2 #180
+2025/10/18-02:27:18.815 221a Level-0 table #183: started
+2025/10/18-02:27:18.844 221a Level-0 table #183: 2208668 bytes OK
+2025/10/18-02:27:18.846 221a Delete type=0 #179
+2025/10/18-02:38:35.006 221a Level-0 table #185: started
+2025/10/18-02:38:35.045 221a Level-0 table #185: 2212717 bytes OK
+2025/10/18-02:38:35.047 221a Delete type=0 #182
+2025/10/18-02:40:18.947 221a Level-0 table #187: started
+2025/10/18-02:40:18.979 221a Level-0 table #187: 2209305 bytes OK
+2025/10/18-02:40:18.982 221a Delete type=0 #184
+2025/10/18-02:49:28.827 221a Level-0 table #189: started
+2025/10/18-02:49:28.867 221a Level-0 table #189: 2212125 bytes OK
+2025/10/18-02:49:28.870 221a Delete type=0 #186
+2025/10/18-02:49:28.871 221a Compacting 4@0 + 1@1 files
+2025/10/18-02:49:28.913 221a Generated table #190@0: 2 keys, 1104527 bytes
+2025/10/18-02:49:28.913 221a Compacted 4@0 + 1@1 files => 1104527 bytes
+2025/10/18-02:49:28.915 221a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/18-02:49:28.915 221a Delete type=2 #183
+2025/10/18-02:49:28.915 221a Delete type=2 #189
+2025/10/18-02:49:28.915 221a Delete type=2 #181
+2025/10/18-02:49:28.915 221a Delete type=2 #187
+2025/10/18-02:49:28.915 221a Delete type=2 #185

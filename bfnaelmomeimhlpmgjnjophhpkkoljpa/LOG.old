@@ -1,0 +1,28 @@
+2025/10/18-02:23:24.329 2218 Reusing MANIFEST /home/phoenixar/.config/google-chrome/Default/Local Extension Settings/bfnaelmomeimhlpmgjnjophhpkkoljpa/MANIFEST-000001
+2025/10/18-02:23:24.329 2218 Recovering log #336
+2025/10/18-02:23:24.332 2218 Reusing old log /home/phoenixar/.config/google-chrome/Default/Local Extension Settings/bfnaelmomeimhlpmgjnjophhpkkoljpa/000336.log 
+2025/10/18-02:23:24.395 2218 Level-0 table #340: started
+2025/10/18-02:23:24.403 2218 Level-0 table #340: 953156 bytes OK
+2025/10/18-02:23:24.406 2218 Delete type=0 #336
+2025/10/18-02:25:03.255 221a Compacting 2@0 + 1@1 files
+2025/10/18-02:25:03.260 221a Generated table #341@0: 5 keys, 56308 bytes
+2025/10/18-02:25:03.260 221a Compacted 2@0 + 1@1 files => 56308 bytes
+2025/10/18-02:25:03.262 221a compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/18-02:25:03.263 221a Delete type=2 #340
+2025/10/18-02:25:03.263 221a Delete type=2 #335
+2025/10/18-02:25:03.263 221a Delete type=2 #337
+2025/10/18-02:25:29.518 2218 Compacting 1@1 + 1@2 files
+2025/10/18-02:25:29.532 2218 Generated table #342@1: 15 keys, 777004 bytes
+2025/10/18-02:25:29.532 2218 Compacted 1@1 + 1@2 files => 777004 bytes
+2025/10/18-02:25:29.535 2218 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/10/18-02:25:29.535 2218 Delete type=2 #212
+2025/10/18-02:25:29.535 2218 Delete type=2 #341
+2025/10/18-02:32:26.171 221a Level-0 table #344: started
+2025/10/18-02:32:26.187 221a Level-0 table #344: 969683 bytes OK
+2025/10/18-02:32:26.191 221a Delete type=0 #339
+2025/10/18-02:41:27.477 221a Level-0 table #346: started
+2025/10/18-02:41:27.494 221a Level-0 table #346: 958255 bytes OK
+2025/10/18-02:41:27.498 221a Delete type=0 #343
+2025/10/18-02:50:29.477 221a Level-0 table #348: started
+2025/10/18-02:50:29.486 221a Level-0 table #348: 952431 bytes OK
+2025/10/18-02:50:29.488 221a Delete type=0 #345
